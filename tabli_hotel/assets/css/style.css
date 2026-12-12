@@ -1,0 +1,196 @@
+/* TABLI HOTEL - Custom Editorial Luxury Stylesheet (Bootstrap 5 Companion) */
+:root {
+  --tabli-forest: #113224;
+  --tabli-forest-light: #1B4332;
+  --tabli-gold: #C59B38;
+  --tabli-gold-dark: #A67E22;
+  --tabli-cream: #FAF8F3;
+  --tabli-surface: #F2EEE4;
+  --tabli-charcoal: #1C201E;
+  --tabli-muted: #5C6660;
+  --tabli-border: rgba(17, 50, 36, 0.12);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--tabli-cream);
+  color: var(--tabli-charcoal);
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, .font-display {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: -0.01em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Navbar */
+.tabli-navbar {
+  background-color: rgba(250, 248, 243, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--tabli-border);
+}
+
+.tabli-brand {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--tabli-forest) !important;
+  font-size: 1.25rem;
+}
+
+.tabli-nav-link {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--tabli-charcoal) !important;
+  padding: 0.4rem 0.85rem !important;
+  position: relative;
+  white-space: nowrap;
+}
+
+.tabli-nav-link:hover,
+.tabli-nav-link.active {
+  color: var(--tabli-forest) !important;
+}
+
+.tabli-nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0.85rem;
+  right: 0.85rem;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--tabli-gold);
+}
+
+/* Buttons */
+.btn-tabli-primary {
+  background-color: var(--tabli-forest);
+  color: #FFFFFF;
+  border: 1px solid var(--tabli-forest);
+  padding: 0.65rem 1.5rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+  border-radius: 0.375rem;
+  transition: all 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-tabli-primary:hover {
+  background-color: var(--tabli-forest-light);
+  color: #FFFFFF;
+}
+
+.btn-tabli-gold {
+  background-color: var(--tabli-gold);
+  color: #112219;
+  border: 1px solid var(--tabli-gold);
+  padding: 0.65rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 0.375rem;
+  transition: all 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-tabli-gold:hover {
+  background-color: var(--tabli-gold-dark);
+  color: #FFFFFF;
+}
+
+/* Hero Section */
+.tabli-hero {
+  position: relative;
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  color: #FFFFFF;
+}
+
+.tabli-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 34, 24, 0.42) 0%, rgba(11, 34, 24, 0.72) 60%, rgba(11, 34, 24, 0.88) 100%);
+}
+
+.tabli-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Cards & Surfaces */
+.tabli-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--tabli-border);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tabli-card:hover {
+  transform: translateY(-2px);
+}
+
+.tabli-card-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.tabli-section-surface {
+  background-color: var(--tabli-surface);
+  border-top: 1px solid var(--tabli-border);
+  border-bottom: 1px solid var(--tabli-border);
+}
+
+.tabli-footer {
+  background-color: var(--tabli-forest);
+  color: rgba(250, 248, 243, 0.86);
+}
+
+.tabli-footer a {
+  color: rgba(250, 248, 243, 0.82);
+  text-decoration: none;
+}
+
+.tabli-footer a:hover {
+  color: var(--tabli-gold);
+}
+
+/* Admin Sidebar */
+.admin-sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background-color: var(--tabli-forest);
+  color: #FAF8F3;
+}
+
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  color: rgba(250, 248, 243, 0.78);
+  text-decoration: none;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.admin-nav-link:hover,
+.admin-nav-link.active {
+  background-color: rgba(197, 155, 56, 0.16);
+  color: #FFFFFF;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF;
+  }
+}

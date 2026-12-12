@@ -1,0 +1,6 @@
+{
+  "name": "TABLI HOTEL",
+  "description": "Luxury hotel website, online room reservation system, and management dashboard for TABLI HOTEL in Injibara, Amhara Region, Ethiopia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
